@@ -1,9 +1,5 @@
 # Publicación y privacidad de mi repositorio
 
-> **Plantilla.** Tu repositorio es **público** y lo podrá ver cualquiera, también un empleador. Esta lista te ayuda a publicar solo lo que quieres y a no exponer nada que no debas. Pásala **antes de hacer público el repositorio** y repásala antes de cada entrega (H1, H2, H3).
-
-> **Regla de datos.** En el repositorio público solo va lo **técnico** y la **autoría que tú elijas** (nombre real o alias). Los **datos personales** (tuyos o de otras personas), el **seguimiento y la evaluación** y los **datos de la empresa de prácticas** no se publican nunca. Si tienes dudas sobre qué publicar o eres menor de edad, **consúltalo con tu tutor** antes de hacer público el repositorio.
-
 ## 1. Qué es público y qué no
 
 | Va en el repositorio público | NO va en el repositorio público |
@@ -13,7 +9,6 @@
 | Tareas, cambios e incidencias **técnicos** | **Datos de la empresa de prácticas** (ni su nombre, sin autorización escrita) |
 | Revisión técnica de *pull requests* | Datos personales de otras personas |
 
-> Tu tutor te indicará **dónde** se guarda el seguimiento (repositorio privado compartido con él, o el aula virtual).
 
 ## 2. Lista antes de publicar
 
@@ -41,6 +36,6 @@ Para una entrevista conviene tu **nombre real**. Si prefieres no exponerlo, usa 
 
 | Pregunta | Mi respuesta |
 |---|---|
-| ¿Nombre real o alias? | [RELLENAR] |
-| ¿Repositorio público o privado hasta la defensa (excepción)? | [RELLENAR] |
-| ¿Dónde se guarda mi seguimiento? | [RELLENAR] |
+| ¿Nombre real o alias? | Alias |
+| ¿Repositorio público o privado hasta la defensa (excepción)? | Publico |
+| ¿Dónde se guarda mi seguimiento? | - |

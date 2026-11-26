@@ -6,4 +6,8 @@ Una entrada **cada semana**. El tutor lo revisa y comenta en el Pull Request.
 
 | Fecha | Horas gestión/doc. | Horas producto | Acuerdos | Avances | Bloqueos | Siguiente paso |
 |---|---|---|---|---|---|---|
-| 2026-11-06 | | | | | | |
+| 2026-11-06 | 2h | 0h | --- | Semana 1 | --- | Realizar Semana 2 |
+| 2026-11-25 | 4h | 0h| --- | Semana 2 | --- | Continuar Semana 2 |
+| 2026-11-26 | 2h | 0h| --- | Semana 2 | --- | Iniciar Semana 3 |
+
+
