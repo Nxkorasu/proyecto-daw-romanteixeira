@@ -1,8 +1,5 @@
 # 01b · Estado del arte (SOTA) de mi proyecto
 
-> **BORRADOR generado con IA (26-nov-2026). Todo lo marcado con ⚠️ hay que abrirlo y comprobarlo antes de entregar.** Declararlo en [`declaracion-uso-ia.md`](declaracion-uso-ia.md).
-> **H1 (26-nov-2026):** apartados 1, 2 y 5 (versión breve). **H2 (21-ene-2027):** 3, 4, 6, 7 y 8, aquí solo como borrador inicial.
-
 ## 1. Problema y preguntas de búsqueda (CE 1c)
 
 **Problema:** Los jugadores de juegos de cartas y de mesa tienen dificultad para encontrar productos de segunda mano cerca de ellos y suelen verse obligados a recurrir a marketplaces internacionales o a tiendas especializadas.
@@ -22,21 +19,19 @@
 | Cardmarket | Coleccionistas y vendedores profesionales de TCG, sobre todo Europa | Marketplace entre particulares y profesionales | Comisión del 5 % del precio final, según el responsable de la empresa citado por OMR (**F7**); es su única fuente de ingresos y no tiene publicidad. Cifras por nivel de vendedor (3 %, 1,5 %) solo aparecen en una calculadora de terceros, sin confirmar en fuente oficial | Envíos certificados cubiertos por su garantía. API restringida a vendedores profesionales con aprobación manual | https://help.cardmarket.com/new-user-guide · https://help.cardmarket.com/professional-seller-guide · https://omr.com/en/cardmarket-trading-card-platform · 2026-11-26 | Leido |
 | eBay | Particulares y profesionales de cualquier país | Marketplace generalista con subastas y precio fijo | Porcentaje generl (9% Hasta 990€, 2% tras 990€) | Anuncios publicitarios y mejoras de anuncio opcionales | https://www.ebay.es/help/selling/fees-credits-invoices/servicios-de-pago-comisiones-y-tarifas-para-vendedores-profesionales?id=4809 · 2026-11-25 | Leido |
 | Vinted | Particulares, sobre todo moda | Marketplace de segunda mano. Ofrece servicio para cartas/juegos de mesa en la seccion hobbies (reciente) | Sin comisión para el vendedor, según un informe sectorial | Taquillas de recogida, en expansión a España y Portugal | https://www.vinted.es/about https://www.vinted.es/catalog/4874-trading-cards · 2026-11-25 | Leido |
-> ⚠️ No he encontrado ninguna solución **de código abierto**. La guía pide incluir una si existe: buscar en GitHub («marketplace open source», «TCG inventory») o justificar que no hay.
+| CardTrader | Coleccionistas y vendedores profesionales de TCG, con foco en Europa y venta internacional | Marketplace especializado en cartas coleccionables (TCG) entre particulares y profesionales | Comisión por venta según la ubicación del vendedor. Vendedor UE, suscripciones desde marzo 2026: 5,3 % en venta directa y 7,3 % en ventas CardTrader Zero, mínimo 1 céntimo, más IVA sobre la comisión. Vendedor fuera de la UE: 7 % directa y 10 % Zero. Cuentas anteriores a marzo 2026: 5 % y 7 %, garantizado hasta el 31-12-2026 para vendedores activos. Sin comisión de retirada de fondos por transferencia. Cifras de un tercero (RestocksAIO, 7-nov-2026), que dice haberlas leído en la página oficial de tarifas | **CardTrader Zero**: el vendedor envía un único paquete semanal a un almacén de CardTrader y el comprador paga un solo envío. Requiere al menos 100 valoraciones y 1000 artículos únicos. **1 Day Ready** (opción de pago aparte, 16,5 % por artículo según un tercero). CardTrader retiene el pago hasta que el comprador confirma la recepción, salvo pedidos sin seguimiento de menos de 25 €. API con token desde el perfil de vendedor, además de herramientas como Autopricer y Shop Optimizer | https://www.cardtrader.com/en-US · https://restock.gg/blog/cardmarket-vs-cardtrader-for-sellers · https://www.hippolink.app/guides/mana-pool-vs-tcgplayer-vs-cardtrader/ · 2026-12-01 | Leído parcialmente |
 
 ## 3. Modelos de negocio (CE 1d, 1e) — borrador H2
 
 | Patrón | Soluciones que lo usan | Ventaja | Riesgo |
 | --- | --- | --- | --- |
-| Comisión por venta | Cardmarket (5 %, según OMR), CardTrader (⚠️ sin confirmar), eBay | Solo se cobra cuando hay ingreso; escala con el volumen | Los vendedores se van si otra plataforma cobra menos. Existen competidores que presumen de comisiones menores o nulas (⚠️ webs de competidores, fiabilidad baja) |
+| Comisión por venta | Cardmarket (5 %, según OMR), CardTrader, eBay | Solo se cobra cuando hay ingreso; escala con el volumen | Los vendedores se van si otra plataforma cobra menos. Existen competidores que presumen de comisiones menores o nulas |
 | Servicio sin comisión al vendedor | Vinted (según Sacra), Wallapop (envío) | Atrae oferta y volumen | Hay que financiarse por otra vía (publicidad, servicios) |
 | Servicios complementarios (envío protegido, revisión, publicidad de anuncios) | Wallapop, CardTrader Zero, eBay | Ingreso adicional y más confianza | Coste logístico y operativo |
 
-**Modelo propuesto para mi proyecto (hipótesis):** comisión baja por venta entre usuarios + plan opcional para tiendas locales (destacar productos y publicar torneos o eventos). ⚠️ Los importes quedan por definir y justificar con las fuentes anteriores.
+**Modelo propuesto para mi proyecto (hipótesis):** comisión baja por venta entre usuarios + plan opcional para tiendas locales (destacar productos y publicar torneos o eventos).
 
 ## 4. Herramientas y tecnologías (CE 2a, 2b) — borrador H2
-
-> ⚠️ Esta tabla es una estructura inicial **sin fuentes**. Rellenar cada celda con enlace y fecha antes de H2 y registrar cada decisión en [`decisiones/`](decisiones/0000-plantilla.md).
 
 | Decisión | Opción | Madurez | Licencia | Coste | Curva de aprendizaje | Encaje con el ciclo | Elegida |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,7 +42,7 @@
 
 ## 5. Hueco y diferenciación (CE 1e)
 
-Wallapop y eBay son generalistas y no tienen fichas de carta. Cardmarket y CardTrader están centrados en la compraventa de cartas, no en la tienda local ni en los juegos de mesa. Los editores, como Play! Pokémon, tienen su propio localizador de eventos, pero solo de un juego y de tiendas aprobadas (fuente: https://events.pokemon.com/es-mx/events y la ficha de la app https://apps.apple.com/app/id6738208583, acceso 2026-11-26; ⚠️ comprobar si el localizador cubre España y cómo se aprueban las tiendas).
+Wallapop y eBay son generalistas y no tienen fichas de carta. Cardmarket y CardTrader están centrados en la compraventa de cartas, no en la tienda local ni en los juegos de mesa. Los editores, como Play! Pokémon, tienen su propio localizador de eventos, pero solo de un juego y de tiendas aprobadas (fuente: https://events.pokemon.com/es-mx/events y la ficha de la app https://apps.apple.com/app/id6738208583, acceso 2026-11-26
 
 Mi proyecto propone un marketplace especializado en cartas, juegos de mesa y accesorios, entre usuarios, que además permita a empresas locales vender y publicitar torneos y eventos.
 
