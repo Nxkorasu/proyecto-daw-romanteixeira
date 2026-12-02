@@ -6,4 +6,6 @@ Esta bitácora **hace de declaración de uso de IA** del módulo.
 
 | Fecha | Agente y modelo | Qué pedí | Qué acepté o cambié | Dónde quedó | Revisión humana |
 |---|---|---|---|---|---|
-| *(ejemplo ficticio, bórralo)* 2026-11-17 | `guia` con `opencode/deepseek-v4.1-flash-free` | «Guíame en el paso 0» | Seguí sus pasos; el nombre del repositorio lo cambié a mano | (sin ficheros) | sí |
+| 2026-11-25 | `documentador` con `opencode/big-pickle` | Ayuda con Sota/Analisis (Formateo) | Formato Actual de los documentos | `docs/01b-sota.md`, `docs/01-analisis.md` | Verificado |
+| 2026-11-25 | `Claude` (chat web, plan gratuito) · Sonnet 5.5 | «Busca soluciones que ya existen (SOTA)» | Informacion Compilada | `docs/01b-sota.md` | Verificado |
+| 2026-12-01 | `documentador` con `opencode/big-pickle` | «Ayúdame a formatear la documentación» | Formateo en este documento | - | Verificado |
